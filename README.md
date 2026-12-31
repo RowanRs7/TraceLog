@@ -1,8 +1,12 @@
 # 留痕 TraceLog
 
-macOS 双窗口工作记录客户端。待办、原始记录、采集配置和报告保存在用户自己的 PostgreSQL。桌面端不会创建本地数据库。浏览器演示与桌面端相互独立。
+[**⬇ 下载 TraceLog v0.1.1 毛玻璃版 DMG**](https://github.com/RowanRs7/TraceLog/releases/download/v0.1.1/TraceLog_0.1.1_aarch64.dmg) · Apple 芯片 Mac · macOS 12 及以上 · [发布说明](https://github.com/RowanRs7/TraceLog/releases/tag/v0.1.1) · [SHA-256 校验文件](https://github.com/RowanRs7/TraceLog/releases/download/v0.1.1/SHA256SUMS.txt)
 
-仓库提供源码。要在 Mac 上生成应用和安装包，请按下方「构建与测试」安装依赖，运行 `pnpm bundle:local`。
+打开 DMG，将 **TraceLog** 拖入「应用程序」后启动。升级前请先按 ⌘ Q 退出旧版。
+
+> 此版本使用临时签名，未经 Apple 公证，macOS 可能会阻止首次打开。
+
+TraceLog 是 macOS 双窗口工作记录客户端。待办、原始记录、采集配置和报告保存在你自己的 PostgreSQL 中。桌面端不创建本地数据库。浏览器演示与桌面端相互独立。
 
 ## 桌面待办
 
