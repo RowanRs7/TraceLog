@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "TraceLog",
+  "version": "0.1.1",
+  "identifier": "app.tracelog.desktop",
+  "build": {
+    "devUrl": "http://127.0.0.1:5173",
+    "frontendDist": "../dist",
+    "beforeDevCommand": "pnpm dev",
+    "beforeBuildCommand": "pnpm build"
+  },
+  "app": {
+    "macOSPrivateApi": true,
+    "windows": [
+      {"label":"center","title":"留痕 · 工作中心","url":"index.html?window=center","width":1180,"height":800,"minWidth":840,"minHeight":610,"center":true,"visible":false,"incognito":true},
+      {
+        "label":"widget", "title":"留痕 · 待办", "url":"index.html?window=widget",
+        "width":360, "height":480, "resizable":false, "decorations":false,
+        "visible":false, "incognito":true, "transparent":true, "shadow":true,
+        "windowEffects":{"effects":["liquidGlassRegular","sidebar"],"state":"active","radius":22}
+      }
+    ],
+    "security": {"csp":"default-src 'self'; connect-src 'self' ipc: http://ipc.localhost; style-src 'self' 'unsafe-inline'; img-src 'self' data:"}
+  },
+  "bundle": {"active":true,"targets":["app","dmg"],"icon":["icons/icon.icns","icons/icon.png"],"macOS":{"minimumSystemVersion":"12.0"}}
+}
